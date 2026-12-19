@@ -2,7 +2,7 @@
 # Core Java Practice
 
 ## Description
-This repository contains my basic Java programs
+This repository contains my basic Java program
 and practice exercises.
 
 ## Tech Stack
