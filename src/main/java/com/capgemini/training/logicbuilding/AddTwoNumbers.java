@@ -1,3 +1,5 @@
+package com.capgemini.training.logicbuilding;
+
 
 import java.util.Scanner;
 
@@ -18,3 +20,4 @@ public class AddTwoNumbers {
         sc.close();
     }
 }
+

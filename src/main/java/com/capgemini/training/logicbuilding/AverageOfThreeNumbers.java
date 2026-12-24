@@ -1,3 +1,5 @@
+package com.capgemini.training.logicbuilding;
+
 
 import java.util.Scanner;
 
@@ -21,3 +23,4 @@ public class AverageOfThreeNumbers {
         sc.close();
     }
 }
+

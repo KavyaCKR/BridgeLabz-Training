@@ -1,3 +1,5 @@
+package com.capgemini.training.logicbuilding;
+
 
 import java.util.Scanner;
 
@@ -15,3 +17,4 @@ public class KilometersToMiles {
         sc.close();
     }
 }
+
