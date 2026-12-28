@@ -23,13 +23,6 @@ Java programming practice and assignments completed as part of the Capgemini Exc
 | 24-12-2026 | Arrays | Completed Level 1 and Level 2. |
 | 28-12-2026 | Core Programming | Consolidated topic-wise programs and added Arrays programs. |
 
-## Branch Details
-
-| Branch | Purpose |
-|---|---|
-| `main` | Repository overview and progress tracking |
-| `dev` | Development branch |
-| `feature/core-programming` | Consolidated Java practice programs |
 
 ## Technologies Used
 
@@ -40,14 +33,36 @@ Java programming practice and assignments completed as part of the Capgemini Exc
 | GitHub | Repository hosting |
 | Notepad++ | Code editor |
 
+## Branch Details
+
+| Branch | Purpose |
+|---|---|
+| `main` | Repository overview and progress tracking |
+| `dev` | Development branch |
+| `feature/core-programming` | Consolidated Java practice programs |
+
+
 ## Repository Structure
 
-| Folder | Contents |
-|---|---|
-| `arrays` | Level 1 and Level 2 |
-| `controlflow` | Level 1, Level 2 and Level 3 |
-| `logicbuilding` | Logic-building programs |
-| `programmingelement` | Level 1 and Level 2 |
+```mermaid
+graph TD
+    A[BridgeLabz Training] --> B[Java Programs]
+
+    B --> C[Logic Building]
+    B --> D[Programming Elements]
+    B --> E[Control Flow]
+    B --> F[Arrays]
+
+    D --> D1[Level 1]
+    D --> D2[Level 2]
+
+    E --> E1[Level 1]
+    E --> E2[Level 2]
+    E --> E3[Level 3]
+
+    F --> F1[Level 1]
+    F --> F2[Level 2]
+```
 
 
 
