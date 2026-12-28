@@ -44,26 +44,18 @@ Java programming practice and assignments completed as part of the Capgemini Exc
 
 ## Repository Structure
 
-```mermaid
-graph TD
-    A[BridgeLabz Training] --> B[Java Programs]
-
-    B --> C[Logic Building]
-    B --> D[Programming Elements]
-    B --> E[Control Flow]
-    B --> F[Arrays]
-
-    D --> D1[Level 1]
-    D --> D2[Level 2]
-
-    E --> E1[Level 1]
-    E --> E2[Level 2]
-    E --> E3[Level 3]
-
-    F --> F1[Level 1]
-    F --> F2[Level 2]
-```
-
+    BridgeLabz-Training/
+    ├── arrays/
+    │   ├── level1/
+    │   └── level2/
+    ├── controlflow/
+    │   ├── level1/
+    │   ├── level2/
+    │   └── level3/
+    ├── logicbuilding/
+    └── programmingelement/
+        ├── level1/
+        └── level2/
 
 
 
